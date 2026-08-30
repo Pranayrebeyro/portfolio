@@ -71,8 +71,9 @@ textarea {
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: 700;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
     color: #17202a;
 }
 
@@ -1156,7 +1157,7 @@ section:nth-of-type(even) {
 @media (max-width: 400px) {
 
     .logo {
-        font-size: 23px;
+        font-size: 28px;
     }
 
     .hero h1 {
