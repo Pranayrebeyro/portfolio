@@ -999,6 +999,30 @@ section:nth-of-type(even) {
 
     /* HERO */
 
+    .hero-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-content {
+    display: contents;
+}
+
+.hero-image {
+    order: -1;
+}
+
+.hero-image .profile-card {
+    width: 90px;
+    height: 90px;
+}
+
+.hero-image .profile-placeholder {
+    width: 65px;
+    height: 65px;
+    font-size: 22px;
+}
+
     .hero {
         padding: 110px 0 65px;
 
